@@ -358,6 +358,8 @@
   "releases.revision.scroll": "Giữ cửa sổ Xem thay đổi trong khung nhìn khi cuộn ở vùng bên ngoài cửa sổ.",
   "releases.revision.sections": "Cho phép cuộn riêng danh sách mục bị ảnh hưởng, tránh danh sách dài đẩy phần gợi ý phím tắt ra ngoài hoặc làm tràn bố cục so sánh.",
   "releases.revision.displayVersion": "Hiển thị số phiên bản 1.0.0.1 gọn hơn, bỏ dấu thời gian của bản dựng.",
+  "releases.japaneseCopy.title": "1.0.1.1 — Cải thiện giao diện tiếng Nhật",
+  "releases.japaneseCopy.summary": "Diễn đạt rõ hơn bằng tiếng Nhật khi mở tệp cục bộ, tìm kiếm và so sánh thay đổi. Hộp thoại chỉnh sửa giải thích khi nào nội dung chưa lưu sẽ bị mất.",
   "releases.current.title": "1.0.1 — Tìm kiếm và thêm ngôn ngữ giao diện",
   "releases.current.summary": "Đã phát hành trên Chrome Web Store ngày 10 tháng 11 năm 2026.",
   "releases.current.languages": "Thêm tiếng Tây Ban Nha, Đức, Nhật và Romania cho trang Cài đặt, cửa sổ tiện ích, các nút điều khiển trình xem, trình soạn thảo và tìm kiếm.",

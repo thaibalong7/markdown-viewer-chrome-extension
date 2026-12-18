@@ -358,6 +358,8 @@
   "releases.revision.scroll": "Comparația rămâne vizibilă când derulezi în afara cardului.",
   "releases.revision.sections": "Lista secțiunilor afectate se derulează separat, astfel încât listele lungi să nu împingă indicațiile de tastatură sau să depășească zona comparației.",
   "releases.revision.displayVersion": "Versiunea este afișată ca 1.0.0.1, fără marcajul temporal al compilării.",
+  "releases.japaneseCopy.title": "1.0.1.1 — Îmbunătățiri pentru interfața în japoneză",
+  "releases.japaneseCopy.summary": "Texte mai clare în japoneză la deschiderea fișierelor locale, la căutare și la compararea modificărilor. Mesajele editorului explică în ce situații se pierd modificările nesalvate.",
   "releases.current.title": "1.0.1 — Căutare și mai multe limbi",
   "releases.current.summary": "Publicat pe 10 noiembrie 2026 în Magazinul web Chrome.",
   "releases.current.languages": "Interfața este disponibilă și în spaniolă, germană, japoneză și română: în Setări, fereastra extensiei, comenzile vizualizatorului, editor și căutare.",

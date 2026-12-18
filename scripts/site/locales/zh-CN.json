@@ -358,6 +358,8 @@
   "releases.revision.scroll": "在窗口外的遮罩区域滚动时，更改对比窗口保持在视口内。",
   "releases.revision.sections": "受影响的章节列表可独立滚动，较长的列表不会将快捷键提示挤出视野或超出对比布局。",
   "releases.revision.displayVersion": "显示简洁的版本号 1.0.0.1，不再附带构建时间戳。",
+  "releases.japaneseCopy.title": "1.0.1.1 — 日语界面优化",
+  "releases.japaneseCopy.summary": "优化了打开本地文件、搜索和查看差异时的日语文案。编辑提示会说明哪些操作会丢失未保存的修改。",
   "releases.current.title": "1.0.1 — 搜索和更多界面语言",
   "releases.current.summary": "2026 年 11 月 10 日已在 Chrome 应用商店发布。",
   "releases.current.languages": "设置页、扩展弹出窗口、查看器控件以及编辑和搜索功能新增西班牙语、德语、日语和罗马尼亚语支持。",

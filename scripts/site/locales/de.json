@@ -358,6 +358,8 @@
   "releases.revision.scroll": "Der Änderungsvergleich bleibt sichtbar, wenn außerhalb der Karte gescrollt wird.",
   "releases.revision.sections": "Die Liste betroffener Abschnitte scrollt unabhängig, sodass lange Listen weder den Tastaturhinweis verdrängen noch über die Vergleichsansicht hinausragen.",
   "releases.revision.displayVersion": "Die Versionsanzeige lautet 1.0.0.1 ohne Build-Zeitstempel.",
+  "releases.japaneseCopy.title": "1.0.1.1 — Verbesserungen für die japanische Oberfläche",
+  "releases.japaneseCopy.summary": "Klarere japanische Texte beim Öffnen lokaler Dateien, bei der Suche und beim Vergleich von Änderungen. Hinweise im Editor erklären, wann ungespeicherte Änderungen verloren gehen.",
   "releases.current.title": "1.0.1 — Suche und weitere Sprachen",
   "releases.current.summary": "Am 10. November 2026 im Chrome Web Store veröffentlicht.",
   "releases.current.languages": "Die Oberfläche ist nun auch auf Spanisch, Deutsch, Japanisch und Rumänisch verfügbar: in den Einstellungen, im Erweiterungsfenster, im Viewer sowie im Editor und in der Suche.",

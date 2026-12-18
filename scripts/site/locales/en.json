@@ -358,6 +358,8 @@
   "releases.revision.scroll": "Keep the change review dialog in view when scrolling over the area outside it.",
   "releases.revision.sections": "Scroll the affected-section list independently so long lists do not push the keyboard hint out of view or overflow the comparison layout.",
   "releases.revision.displayVersion": "Display the clean version 1.0.0.1 without a build timestamp.",
+  "releases.japaneseCopy.title": "1.0.1.1 — Japanese interface improvements",
+  "releases.japaneseCopy.summary": "Clearer Japanese wording for opening local files, searching, and comparing changes. Editor prompts explain when unsaved work will be lost.",
   "releases.current.title": "1.0.1 — Search and more interface languages",
   "releases.current.summary": "Released November 10, 2026 on Chrome Web Store.",
   "releases.current.languages": "Add Spanish, German, Japanese, and Romanian across Settings, Popup, Viewer controls, and editor/search labels.",

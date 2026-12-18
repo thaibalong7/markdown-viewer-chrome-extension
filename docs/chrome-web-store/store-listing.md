@@ -1,6 +1,6 @@
 # Store listing copy and reviewer setup
 
-Release listing reference for **1.0.1**, released on **2026-11-10**. See the [release record](./release-1.0.1.md); Git history preserves previous descriptions.
+Listing reference for the Japanese wording update in **1.0.1.1**. See the [release record](./release-1.0.1.1.md).
 
 ## Name and short descriptions
 
@@ -13,7 +13,7 @@ Use **Markdown Plus - Free Markdown Viewer** as the extension name. The Store na
 | Simplified Chinese (`zh_CN`) | 完全免费的 Chrome Markdown 查看器和 MD 阅读器。直接打开本地 .md 文件，支持自定义主题、代码高亮、数学公式和 Mermaid 图表。 |
 | Spanish (`es`) | Visor Markdown gratuito para Chrome. Abre archivos .md locales con temas, resaltado de código, fórmulas y diagramas Mermaid. |
 | German (`de`) | Kostenloser Markdown-Viewer für Chrome. Lokale .md-Dateien mit Designs, Codehervorhebung, Formeln und Mermaid-Diagrammen öffnen. |
-| Japanese (`ja`) | Chrome 用の無料 Markdown ビューア。ローカルの .md ファイルを開けます。テーマ、コードハイライト、数式、Mermaid の図に対応しています。 |
+| Japanese (`ja`) | パソコンにある Markdown（.md）ファイルを Chrome で読める無料ビューア。テーマの変更、コードの色分け、数式や Mermaid の図の表示に対応。 |
 | Romanian (`ro`) | Vizualizator Markdown gratuit pentru Chrome. Deschide fișiere .md locale cu teme, evidențierea codului, formule și diagrame Mermaid. |
 
 ## Detailed descriptions
@@ -28,7 +28,7 @@ Copy the complete plain-text file into the Description field for its matching St
 - [Japanese](./store-description.ja.txt)
 - [Romanian](./store-description.ro.txt)
 
-Each description uses a short introduction, a vertical feature list, free-use terms, file-access setup, privacy qualifications, an issue-report URL, and a source-code URL. Find/workspace search is available in 1.0.1; these descriptions focus on the broader reading features.
+The descriptions cover core features, pricing, file-access setup, privacy, and support. The Japanese description also mentions the document and folder search introduced in 1.0.1.
 
 The Spanish, German, Japanese, and Romanian descriptions link to their corresponding website privacy pages. Those editions are prepared in the local website output; verify that the matching policy URLs are published before using these descriptions for a Store submission.
 

@@ -4,7 +4,7 @@
       "backToOriginalFile": "元のファイルに戻る",
       "backToTop": "先頭に戻る",
       "cancel": "キャンセル",
-      "clear": "クリア",
+      "clear": "履歴を消去",
       "close": "閉じる",
       "collapseFolders": "フォルダを折りたたむ",
       "copyContent": "内容をコピー",
@@ -17,21 +17,21 @@
       "leaveWorkspace": "ワークスペースを閉じる",
       "openExtensionDetails": "拡張機能の詳細を開く",
       "openSettings": "設定を開く",
-      "read": "読む",
+      "read": "閲覧",
       "refreshFileList": "ファイル一覧を更新",
       "retry": "再試行",
       "saveChanges": "変更を保存",
-      "viewChanges": "変更を表示",
+      "viewChanges": "差分を表示",
       "viewSource": "ソースを表示"
     },
     "backgroundImage": {
-      "imageIsEmpty": "画像が空です。",
+      "imageIsEmpty": "画像ファイルが空です。",
       "themeBackgroundImageDataIsInvalid": "テーマの背景画像のデータが無効です。",
       "usePNGJPEGWebPAVIFGIFOrAPNG": "PNG、JPEG、WebP、AVIF、GIF、APNG を使用してください。"
     },
     "fileAccess": {
       "allowed": "許可済み",
-      "blocked": "許可されていません"
+      "blocked": "未許可"
     },
     "fileSchemeAccess": {
       "extensionDetailsAreUnavailableOpenChromeExtensionsManually": "拡張機能の詳細を開けません。chrome://extensions を手動で開いてください。"
@@ -43,7 +43,7 @@
       "dbmlDocument": "DBML ドキュメント",
       "image": "画像",
       "markdownDocument": "Markdown ドキュメント",
-      "mermaidDiagram": "Mermaid 図",
+      "mermaidDiagram": "Mermaid の図",
       "plainTextDocument": "テキストドキュメント",
       "sqlDocument": "SQL ドキュメント",
       "svgImage": "SVG 画像"
@@ -59,7 +59,7 @@
       "ro": "Română"
     },
     "messages": {
-      "copiedFolderValue": "フォルダ {0} をコピーしました",
+      "copiedFolderValue": "フォルダ「{0}」をコピーしました",
       "settingsResetToDefault": "設定を初期値に戻しました。",
       "settingsSaved": "設定を保存しました。"
     },
@@ -72,7 +72,7 @@
       "error": "エラー",
       "failed": "失敗",
       "loading": "読み込み中…",
-      "modified": "変更あり",
+      "modified": "未保存",
       "ready": "準備完了",
       "rendering": "描画中",
       "saved": "保存済み",
@@ -92,8 +92,8 @@
       "vscodeDark": "ダーク（VS Code）"
     },
     "watchModes": {
-      "ask": "更新前に確認する",
-      "auto": "自動更新",
+      "ask": "読み込み前に確認",
+      "auto": "自動で読み込む",
       "off": "オフ"
     }
   },
@@ -103,21 +103,21 @@
         "controlCharacter": "制御文字",
         "foldLine": "行を折りたたむ",
         "foldedCode": "折りたたまれたコード",
-        "foldedLines": "折りたたんだ行:",
+        "foldedLines": "折りたたんだ行：",
         "selectionDeleted": "選択範囲を削除しました",
         "unfold": "展開",
         "unfoldLine": "行を展開",
-        "unfoldedLines": "展開した行:"
+        "unfoldedLines": "展開した行："
       },
       "search": {
-        "currentMatch": "現在の一致箇所",
+        "currentMatch": "選択中の検索結果",
         "go": "移動",
         "goToLine": "行に移動",
         "onLine": "行",
         "replacedMatchOnLine": "$ 行目の一致箇所を置換しました",
         "replacedMatches": "$ 件を置換しました",
         "to": "〜",
-        "all": "すべて",
+        "all": "すべて選択",
         "close": "閉じる",
         "find": "検索",
         "matchCase": "大文字と小文字を区別",
@@ -127,66 +127,66 @@
         "replaceAction": "置換",
         "replaceAll": "すべて置換",
         "replaceFieldLabel": "置換後の文字列",
-        "wholeWord": "単語単位"
+        "wholeWord": "単語全体に一致"
       },
-      "browserCannotConnectALocalFileForSafe": "このブラウザでは、ローカルファイルを安全に編集するための機能を利用できません。",
+      "browserCannotConnectALocalFileForSafe": "このブラウザではローカルファイルを直接編集できません。",
       "connectDialog": {
-        "checkBothItsFolderAndFilenameDoNot": "フォルダとファイル名の両方を確認してください。同じ名前のコピーは選ばないでください。",
-        "chooseThisExactFileInChromeSPicker": "Chrome のファイル選択画面で、このファイルを選んでください。",
-        "chromeDoesNotAutomaticallyGrantWriteAccessFrom": "ローカルファイルの URL を開くだけでは、Chrome の書き込み権限は付与されません。編集を始める前に、Markdown Plus で元のファイルを確認する必要があります。",
-        "connectTheOriginalFileBeforeEditing": "編集する元のファイルを選択",
+        "checkBothItsFolderAndFilenameDoNot": "別のファイルを編集しないよう、フォルダとファイル名を確認してください。同じ名前のコピーは選ばないでください。",
+        "chooseThisExactFileInChromeSPicker": "ファイル選択画面で、上に表示されているファイルを選んでください。",
+        "chromeDoesNotAutomaticallyGrantWriteAccessFrom": "ファイルを開いただけでは、Chrome は書き込みを許可しません。編集を始めるには、いま表示しているファイルを保存先として選んでください。",
+        "connectTheOriginalFileBeforeEditing": "編集するファイルを選択",
         "currentFile": "現在のファイル",
         "safeEditing": "安全に編集するために",
         "unknownLocalFile": "不明なローカルファイル",
-        "useSaveOrCtrlCmdSToWrite": "「保存」または Ctrl/Cmd+S で、選択した元のファイルに変更を保存できます。",
-        "verifyFileAndEdit": "ファイルを確認して編集",
+        "useSaveOrCtrlCmdSToWrite": "「保存」または Ctrl/Cmd+S で、選んだファイルに変更を保存できます。",
+        "verifyFileAndEdit": "ファイルを選んで編集",
         "verifyingFile": "ファイルを確認中…"
       },
-      "connectedSaveTargetValue": "保存先のファイル: {0}",
+      "connectedSaveTargetValue": "保存先：{0}",
       "discard": "変更を破棄",
       "exitConfirmation": {
         "title": "変更を破棄して編集を終了しますか？",
-        "yourUnsavedChangesWillBeLostTheSaved": "未保存の変更は失われます。保存済みのファイルは変更されません。"
+        "yourUnsavedChangesWillBeLostTheSaved": "編集中の内容は失われます。ファイルには最後に保存した内容が残ります。"
       },
       "file": "このファイル",
       "keepEditing": "編集を続ける",
       "loadingEditor": "エディタを読み込み中…",
-      "originalFileIsNotConnectedExitEditMode": "元のファイルにアクセスできません。編集を終了し、ファイルを選び直してから保存してください。",
+      "originalFileIsNotConnectedExitEditMode": "保存先のファイルにアクセスできません。編集を終了し、ファイルを選び直してください。",
       "resizeHandle": {
         "dragToResizeTheEditorAndPreviewWhen": "ドラッグしてエディタとプレビューの幅を調整できます。フォーカス中は左右の矢印キーでも調整できます（1 回につき 16 px）。",
         "resizeEditorAndPreview": "エディタとプレビューの幅を調整"
       },
       "saveFailed": "保存できませんでした。",
-      "saveFailedValue": "保存できませんでした: {0}",
-      "savedToTheConnectedOriginalFile": "選択した元のファイルに保存しました",
+      "saveFailedValue": "保存できませんでした。{0}",
+      "savedToTheConnectedOriginalFile": "元のファイルに保存しました",
       "selectedFile": "選択したファイル",
-      "selectedFileValueIsNotTheFileYou": "選択したファイル（「{0}」）は編集中のファイル（「{1}」）と異なります。Markdown Plus に表示されている元のファイルを選んでください。",
+      "selectedFileValueIsNotTheFileYou": "選んだファイル「{0}」は、いま開いているファイル「{1}」と異なります。いま開いているファイルを選んでください。",
       "statusBar": {
         "col": "、列",
         "ln": "行",
-        "target": "保存先:"
+        "target": "保存先："
       },
       "updateConfirmation": {
-        "discardDraftAndLoadDiskVersion": "下書きを破棄して保存済みの版を開く",
+        "discardDraftAndLoadDiskVersion": "変更を破棄して読み込む",
         "editModeWillClose": "編集を終了します",
-        "exitEditModeAndLoadDiskVersion": "編集を終了して保存済みの版を開く",
-        "externalUpdateIsAlreadySavedOnDiskThis": "外部での変更はすでにディスクに保存されています。この操作では、Markdown Plus に表示する内容だけが変わります。",
-        "latestVersionIsAlreadyOnDiskMarkdownPlus": "最新の版はすでにディスクに保存されています。エディタを閉じ、その版を読み込み直します。",
-        "loadingDiskVersion": "保存済みの版を読み込み中…",
-        "loadingTheDiskVersionClosesTheEditorAnd": "保存済みの版を開くと、エディタが閉じられ、ファイルが読み込み直されます。",
-        "loadingTheDiskVersionPermanentlyReplacesYourDraft": "保存済みの版を開くと、下書きは完全に破棄され、エディタが閉じられます。",
-        "loadingThisUpdateWillCloseEditMode": "この更新を読み込むと編集を終了します",
-        "unsavedDraftWillBeDiscarded": "未保存の下書きは破棄されます",
-        "versionOnDiskChangedOutsideMarkdownPlusLoading": "ファイルが Markdown Plus の外部で変更されました。ディスクの版を開くと、編集中の下書きは完全に置き換えられ、編集を終了します。",
-        "yourUnsavedDraftWillBeDiscarded": "未保存の下書きは破棄されます"
+        "exitEditModeAndLoadDiskVersion": "編集を終了して読み込む",
+        "externalUpdateIsAlreadySavedOnDiskThis": "ファイルに保存済みの内容を表示するだけの操作です。ファイル自体は変更されません。",
+        "latestVersionIsAlreadyOnDiskMarkdownPlus": "編集中にファイルが外部で更新されました。編集を終了し、ファイルに保存された最新の内容を読み込みます。",
+        "loadingDiskVersion": "保存済みの内容を読み込み中…",
+        "loadingTheDiskVersionClosesTheEditorAnd": "編集を終了し、ファイルに保存された最新の内容を読み込みます。",
+        "loadingTheDiskVersionPermanentlyReplacesYourDraft": "ファイルに保存された最新の内容を読み込むと、編集が終了し、未保存の変更は復元できません。",
+        "loadingThisUpdateWillCloseEditMode": "読み込むと編集を終了します",
+        "unsavedDraftWillBeDiscarded": "未保存の変更は失われます",
+        "versionOnDiskChangedOutsideMarkdownPlusLoading": "ファイルが外部で更新されました。保存済みの内容を読み込むと編集が終了し、未保存の変更は復元できません。",
+        "yourUnsavedDraftWillBeDiscarded": "未保存の変更は失われます"
       },
-      "valueChangedOnDiskAfterEditingStartedReload": "編集開始後に、ディスク上の「{0}」が変更されました。外部での変更を上書きしないよう、保存前にファイルを読み込み直してください。",
-      "valueDoesNotMatchTheDocumentCurrentlyOpen": "「{0}」は Markdown Plus で開いているドキュメントと一致しません。ファイルが変更されている場合はビューアを再読み込みするか、元のファイルを選んでください。",
-      "verifiedSaveTargetValue": "確認済みの保存先: {0}",
-      "youHaveUnsavedChangesOpenAnotherDocumentAnd": "未保存の変更があります。変更を破棄して別のドキュメントを開きますか？"
+      "valueChangedOnDiskAfterEditingStartedReload": "編集中に「{0}」が外部で更新されました。外部で保存された変更を上書きしないよう、保存する前にファイルを読み込み直してください。",
+      "valueDoesNotMatchTheDocumentCurrentlyOpen": "「{0}」の内容が、いま表示しているファイルと一致しません。元のファイルを選び直してください。元のファイルが外部で変更された場合は、ページを再読み込みしてください。",
+      "verifiedSaveTargetValue": "確認した保存先：{0}",
+      "youHaveUnsavedChangesOpenAnotherDocumentAnd": "未保存の変更があります。変更を破棄して別のファイルを開きますか？"
     },
     "actions": {
-      "copyLinkUnavailableForWorkspaceVirtualFiles": "ワークスペース内の仮想ファイルはリンクをコピーできません",
+      "copyLinkUnavailableForWorkspaceVirtualFiles": "このファイルのリンクはコピーできません",
       "copyOpenFileLink": "開いているファイルのリンクをコピー",
       "customDocumentActionMustBePinnedValue": "カスタムドキュメント操作は固定する必要があります: {0}",
       "duplicateDocumentActionValue": "ドキュメント操作が重複しています: {0}",
@@ -202,16 +202,16 @@
       },
       "exportDocument": "ドキュメントをエクスポート",
       "exportHTMLOrWordDoc": "HTML または Word（.doc）にエクスポート",
-      "focusModeHidePreview": "集中モード — プレビューを隠す",
+      "focusModeHidePreview": "プレビューを隠して編集に集中",
       "output": "出力",
-      "printSaveAsPDF": "印刷 / PDF に保存",
-      "printSaveAsPDFInTheDialogTo": "印刷画面で「PDF に保存」を選ぶと、PDF を出力できます。",
+      "printSaveAsPDF": "印刷／PDF に保存",
+      "printSaveAsPDFInTheDialogTo": "印刷画面の送信先で「PDF に保存」を選べます。",
       "quickAccess": "クイックアクセス",
       "saveCtrlS": "保存（Ctrl+S）",
       "saveMarkdownFile": "Markdown ファイルを保存",
-      "saveNoUnsavedChanges": "保存 — 未保存の変更はありません",
+      "saveNoUnsavedChanges": "保存する変更はありません",
       "theme": {
-        "switch": "{0}テーマに切り替え",
+        "switch": "{0}テーマに切り替える",
         "switched": "{0}テーマに切り替えました",
         "switching": "テーマを切り替え中…"
       },
@@ -223,15 +223,15 @@
       "viewDiagram": "図を表示"
     },
     "app": {
-      "editModeWillCloseAndTheLatestVersion": "編集を終了し、ディスクに保存された最新の版を開きます。続行しますか？",
+      "editModeWillCloseAndTheLatestVersion": "編集を終了し、ファイルに保存された最新の内容を読み込みますか？",
       "fileRouteInThisURLIsNotSupported": "この URL のファイルパスには対応していません",
-      "yourUnsavedDraftWillBePermanentlyDiscardedAnd": "未保存の下書きを完全に破棄して編集を終了します。ディスクに保存された最新の版を開きますか？"
+      "yourUnsavedDraftWillBePermanentlyDiscardedAnd": "編集を終了し、ファイルに保存された最新の内容を読み込みますか？未保存の変更は復元できません。"
     },
     "articleInteractions": {
       "copiedLink": "リンクをコピーしました",
       "openImageZoomView": "画像を拡大表示",
-      "sectionLinksAreUnavailableForThisWorkspaceFile": "このワークスペースファイルではセクションへのリンクを利用できません",
-      "zoomImageValue": "画像を拡大: {0}"
+      "sectionLinksAreUnavailableForThisWorkspaceFile": "このファイルでは見出しへのリンクをコピーできません",
+      "zoomImageValue": "画像を拡大：{0}"
     },
     "code": {
       "copy": {
@@ -240,10 +240,10 @@
       }
     },
     "colors": {
-      "colorFormatsForValue": "{0} の色形式",
+      "colorFormatsForValue": "{0} のカラーコード",
       "copiedValue": "{0} をコピーしました",
       "copyValue": "{0} をコピー",
-      "copyValueValue": "{0} をコピー: {1}",
+      "copyValueValue": "{0} をコピー（{1}）",
       "opacityValue": "不透明度 {0}",
       "valueCopiedToClipboard": "{0} をクリップボードにコピーしました"
     },
@@ -259,7 +259,7 @@
       "documentLoadWasAborted": "ドキュメントの読み込みを中止しました。",
       "documentTypeIsNotLoadableYet": "この種類のドキュメントはまだ読み込めません。",
       "selectedWorkspaceFileHasAnUnsupportedImageType": "選択したワークスペースファイルの画像形式には対応していません。",
-      "selectedWorkspaceFileIsNotARegisteredImage": "選択したワークスペースファイルは、登録された画像形式ではありません。"
+      "selectedWorkspaceFileIsNotARegisteredImage": "選んだファイルは対応する画像形式ではありません。"
     },
     "documents": {
       "dbml": {
@@ -273,8 +273,8 @@
         "loadingValue": "{0} を読み込み中…"
       },
       "markdown": {
-        "emptyMarkdownDocument": "空の Markdown ドキュメント",
-        "someMarkdownEnhancementsCouldNotBeAppliedBasic": "Markdown の一部の拡張表示を適用できませんでした。基本的な Markdown 表示は引き続き利用できます。",
+        "emptyMarkdownDocument": "この Markdown ファイルは空です",
+        "someMarkdownEnhancementsCouldNotBeAppliedBasic": "一部の拡張機能を適用できなかったため、基本の Markdown 表示に切り替えました。",
         "useEditToStartWriting": "「編集」を選ぶと書き始められます。"
       },
       "mermaid": {
@@ -302,7 +302,7 @@
         "copyFileName": "ファイル名をコピー",
         "copyFolderName": "フォルダ名をコピー",
         "copyFolderPath": "フォルダのパスをコピー",
-        "fileDetailsActions": "ファイル詳細の操作",
+        "fileDetailsActions": "ファイルの詳細メニュー",
         "menuLabel": "{0} の操作",
         "moreFileActions": "その他のファイル操作",
         "moreLabel": "{0} のその他の操作"
@@ -311,7 +311,7 @@
         "currentFolderLabel": "このファイルのフォルダ",
         "document": "ドキュメント",
         "noFileSelected": "ファイルが選択されていません",
-        "openFileIsNotListedInTheScanned": "開いているファイルが一覧にありません（スキャンの上限または一覧の制約によるものです）。引き続き開けるよう、先頭に追加しました。",
+        "openFileIsNotListedInTheScanned": "開いているファイルがスキャン結果に含まれなかったため、一覧の先頭に追加しました。",
         "openFileIsNotUnderThisWorkspaceTree": "開いているファイルはこのワークスペースに含まれていません。一覧からファイルを選ぶか、ワークスペースを閉じてください。",
         "scanningFolder": "フォルダをスキャン中…",
         "scanningWorkspace": "ワークスペースをスキャン中…",
@@ -321,7 +321,7 @@
       "file": {
         "copiedFileName": "ファイル名をコピーしました",
         "openInNewTab": "新しいタブで開く",
-        "workspaceFileCannotOpenInABrowserTab": "このワークスペースファイルはブラウザのタブで開けません"
+        "workspaceFileCannotOpenInABrowserTab": "このファイルは別のタブでは開けません"
       },
       "fileCount": {
         "other": "· {count} ファイル"
@@ -331,14 +331,14 @@
         "copiedFolderName": "フォルダ名をコピーしました",
         "copiedFolderPath": "フォルダのパスをコピーしました",
         "expandFolder": "フォルダを展開",
-        "indexedFileCount": "サブフォルダを含め {0} ファイルを登録済み",
-        "toggleLabel": "「{0}」を展開または折りたたむ。"
+        "indexedFileCount": "サブフォルダを含めて {0} 件のファイル",
+        "toggleLabel": "「{0}」を展開・折りたたみ"
       },
       "folderScanner": {
         "file": "ファイル"
       },
       "header": {
-        "adjustScanLimitsInSettings": "設定でスキャンの上限を調整",
+        "adjustScanLimitsInSettings": "設定でスキャンの上限を変更",
         "hideFileDetails": "ファイルの詳細を隠す",
         "openFile": "ファイルを開く",
         "openFileDetails": "ファイルの詳細を開く",
@@ -346,23 +346,23 @@
         "showFileDetails": "ファイルの詳細を表示",
         "switchFolder": "フォルダを切り替え…",
         "thenRefresh": "してから一覧を更新してください。",
-        "unavailableForWorkspaceVirtualFiles": "ワークスペース内の仮想ファイルでは利用できません",
-        "workspaceRoot": "ワークスペースのルート"
+        "unavailableForWorkspaceVirtualFiles": "このファイルでは利用できません",
+        "workspaceRoot": "ワークスペースの最上位フォルダ"
       },
       "hide": "ファイルパネルを隠す",
       "listRefresh": {
-        "openASupportedFileBeforeRefreshingItsFolder": "対応ファイルを開いてから、そのフォルダの一覧を更新してください",
+        "openASupportedFileBeforeRefreshingItsFolder": "一覧を更新するには、このフォルダで対応形式のファイルを開いてください",
         "refreshedFileList": "ファイル一覧を更新しました",
         "selectTheFolderAgainToRefreshItsFile": "フォルダを選び直してファイル一覧を更新してください"
       },
       "navigation": {
         "backToFile": "{0} に戻る",
-        "linkedFileIsNoLongerAvailable": "リンク先のファイルは利用できなくなりました"
+        "linkedFileIsNoLongerAvailable": "リンク先のファイルが見つからないか、アクセスできません"
       },
       "panel": {
         "filesInCurrentFolder": "現在のフォルダのファイル",
         "filesScrollbar": "ファイル一覧のスクロールバー",
-        "noSupportedFilesFoundInThisDirectory": "このフォルダに対応ファイルはありません。",
+        "noSupportedFilesFoundInThisDirectory": "このフォルダに対応形式のファイルが見つかりませんでした。",
         "refreshIsAvailableAfterScanningFinishes": "スキャンが完了すると更新できます",
         "refreshingFileList": "ファイル一覧を更新中",
         "supportedFilesInFolder": "フォルダ内の対応ファイル"
@@ -385,7 +385,7 @@
       "toolbar": {
         "allFoldersAreCollapsed": "すべてのフォルダが折りたたまれています",
         "collapseAllFolders": "すべてのフォルダを折りたたむ",
-        "collapseFoldersOutsideTheOpenFilePath": "開いているファイルのパス以外のフォルダを折りたたむ",
+        "collapseFoldersOutsideTheOpenFilePath": "開いているファイルの場所を残して折りたたむ",
         "fileListControls": "ファイル一覧の操作",
         "scanning": "スキャン中…"
       },
@@ -397,7 +397,7 @@
       "workspaceSession": {
         "scanningImportedFolder": "取り込んだフォルダをスキャン中…",
         "scanningPickedFolder": "選択したフォルダをスキャン中…",
-        "scanningWorkspaceFileListing": "ワークスペースをスキャン中（ファイル一覧）…"
+        "scanningWorkspaceFileListing": "ワークスペースのファイル一覧を読み込み中…"
       }
     },
     "fileLinkActions": {
@@ -416,39 +416,39 @@
     },
     "layout": {
       "editorScrollbar": "エディタのスクロールバー",
-      "previewFontSizeAndLineHeightAreSynced": "編集中は、プレビューの文字サイズと行の高さがエディタと同期します。編集を終了すると、閲覧時の設定に戻ります。",
+      "previewFontSizeAndLineHeightAreSynced": "編集中はプレビューの文字サイズと行間をエディタに合わせます。編集を終了すると閲覧時の設定に戻ります。",
       "previewScrollbar": "プレビューのスクロールバー",
       "resizeHandle": {
         "dragToResizeValueWhenFocusedUseLeft": "ドラッグして {0} の幅を調整できます。フォーカス中は左右の矢印キーでも調整できます（1 回につき 16 px）。",
-        "resizeValue": "{0} のサイズを調整"
+        "resizeValue": "{0} の幅を調整"
       },
       "rightRail": {
-        "documentActionsAndOutline": "ドキュメントの操作とアウトライン"
+        "documentActionsAndOutline": "ドキュメントの操作と目次"
       }
     },
     "lineDiff": {
       "noNewlineAtEndOfFile": "ファイル末尾に改行がありません"
     },
     "media": {
-      "bitmapLimit16384PxPerSide32": "ビットマップ上限: 1 辺 16,384 px / 合計 32 Mi ピクセル。",
-      "bitmapLimit16384PxPerSideOr": "ビットマップ上限: 1 辺 16,384 px、または合計 32 Mi ピクセル。",
+      "bitmapLimit16384PxPerSide32": "画像の上限は、縦・横それぞれ 16,384 px、総画素数 33,554,432 です。",
+      "bitmapLimit16384PxPerSideOr": "画像の上限は、縦・横それぞれ 16,384 px、総画素数 33,554,432 です。",
       "closeImageZoomView": "画像の拡大表示を閉じる",
-      "closeMermaidChart": "Mermaid 図を閉じる",
+      "closeMermaidChart": "Mermaid の図を閉じる",
       "decreaseRenderResolution": "描画解像度を下げる",
       "decreaseResolutionBy025": "解像度を 0.25 下げる",
       "dragAnywhereToPanCtrlScrollPinchTo": "ドラッグで移動  |  Ctrl + スクロール / ピンチで拡大縮小  |  2 本指スクロールで移動  |  +/- で拡大縮小  |  0 で中央に戻す  |  Esc で閉じる",
       "dragToPanCtrlScrollPinchToZoom": "ドラッグで移動  |  Ctrl + スクロール / ピンチで拡大縮小  |  +/- で拡大縮小  |  0 で全体を表示  |  Esc で閉じる",
       "fitImageToView": "画像全体を表示",
-      "higherResolutionUsesMoreMemoryLimit16384": "解像度を上げるとメモリ使用量が増えます。上限: 1 辺 16,384 px / 合計 32 Mi ピクセル。",
-      "imageExceedsBitmapLimit16384PxPer": "画像がビットマップの上限を超えています: 1 辺 16,384 px / 合計 32 Mi ピクセル。",
+      "higherResolutionUsesMoreMemoryLimit16384": "解像度を上げるとメモリ使用量が増えます。上限は縦・横それぞれ 16,384 px、総画素数 33,554,432 です。",
+      "imageExceedsBitmapLimit16384PxPer": "画像がサイズの上限を超えています。上限は縦・横それぞれ 16,384 px、総画素数 33,554,432 です。",
       "imageZoomView": "画像の拡大表示",
       "increaseRenderResolution": "描画解像度を上げる",
       "increaseResolutionBy025": "解像度を 0.25 上げる",
       "maximumForThisImage": "、この画像の上限",
       "maximumValueForThisImage": "この画像の上限は ×{0} です。 ",
-      "mermaidChartZoomView": "Mermaid 図の拡大表示",
-      "openMermaidChartInZoomView": "Mermaid 図を拡大表示で開く",
-      "reCenterMermaidChart": "Mermaid 図を中央に戻す",
+      "mermaidChartZoomView": "Mermaid の図の拡大表示",
+      "openMermaidChartInZoomView": "Mermaid の図を拡大表示",
+      "reCenterMermaidChart": "Mermaid の図を中央に戻す",
       "rendering2": "、描画中",
       "resolution": {
         "ariaLabel": "描画解像度を調整: {0}{1}{2}{3}",
@@ -459,19 +459,19 @@
         "unavailableShort": "対象外"
       },
       "zoomInImage": "画像を拡大",
-      "zoomInMermaidChart": "Mermaid 図を拡大",
+      "zoomInMermaidChart": "Mermaid の図を拡大",
       "zoomOutImage": "画像を縮小",
-      "zoomOutMermaidChart": "Mermaid 図を縮小"
+      "zoomOutMermaidChart": "Mermaid の図を縮小"
     },
     "mermaid": {
       "copyMermaidSource": "Mermaid ソースをコピー",
       "downloadPNG": "PNG をダウンロード",
       "downloadSVG": "SVG をダウンロード",
-      "exportMermaidChart": "Mermaid 図をエクスポート",
-      "exportThisDiagramSVGVectorOrPNGAt": "この図をエクスポート: SVG（ベクター）、または 1〜4 倍の解像度の PNG。",
-      "mermaidChartActions": "Mermaid 図の操作",
+      "exportMermaidChart": "Mermaid の図をエクスポート",
+      "exportThisDiagramSVGVectorOrPNGAt": "SVG（ベクター画像）または PNG（1〜4 倍）で保存できます。",
+      "mermaidChartActions": "Mermaid の図の操作",
       "mermaidSVGCouldNotBeSanitized": "Mermaid の SVG を安全な形式に処理できませんでした。",
-      "openChartInFullScreenZoomView": "図を全画面の拡大表示で開きます。",
+      "openChartInFullScreenZoomView": "画面いっぱいに図を開き、拡大・縮小できます。",
       "png": "PNG",
       "unknownError": "不明なエラー。"
     },
@@ -480,18 +480,18 @@
       "headingCount": {
         "other": "見出し {count} 件"
       },
-      "hide": "アウトラインを隠す",
-      "outlineScrollbar": "アウトラインのスクロールバー",
-      "show": "アウトラインを表示",
+      "hide": "目次を隠す",
+      "outlineScrollbar": "目次のスクロールバー",
+      "show": "目次を表示",
       "summary": "このページの内容",
       "tableOfContents": "目次",
-      "title": "アウトライン"
+      "title": "目次"
     },
     "render": {
       "documentCouldNotBeRendered": "ドキュメントを表示できませんでした",
       "loadingDocument": "ドキュメントを読み込み中",
       "noLoadableCurrentDocumentIsAvailable": "読み込み可能なドキュメントがありません。",
-      "tryAgainIfTheProblemContinuesRefreshThe": "再試行してください。解決しない場合は、ファイルを再読み込みするか、任意の表示機能をオフにしてください。"
+      "tryAgainIfTheProblemContinuesRefreshThe": "もう一度お試しください。それでも表示できない場合は、ページを再読み込みするか、一部のプラグインをオフにしてください。"
     },
     "rendererRegistry": {
       "documentRendererValueHasNoRenderFunction": "ドキュメントレンダラー「{0}」に render() 関数がありません。",
@@ -501,30 +501,30 @@
       "aNewerComparisonIsReady": "新しい比較結果があります。",
       "added": "追加",
       "added2": "行追加 ·",
-      "affectedSections": "影響するセクション",
+      "affectedSections": "変更があったセクション",
       "alt": "Alt",
       "area": "範囲",
       "areas": "変更範囲",
       "beforeTheFirstHeading": "最初の見出しより前",
-      "calculatingChanges": "変更を計算中…",
+      "calculatingChanges": "差分を確認中…",
       "change": "変更",
       "changeSummary": "変更の概要",
       "changedArea": "変更範囲",
       "changedAreaNavigation": "変更範囲の移動",
       "changedAreaValue": "変更範囲 {0}",
       "changedAreasInThisComparison": "この比較の変更範囲",
-      "changesAppliedInTheMostRecentDocumentUpdate": "直近のドキュメント更新で適用された変更です。",
-      "checkLatest": "ファイルの変更を確認",
+      "changesAppliedInTheMostRecentDocumentUpdate": "前回の読み込みで反映された変更です。",
+      "checkLatest": "変更を確認",
       "comparisonIsNoLongerCurrent": "この比較結果は古くなっています。",
       "deleted": "削除済み",
-      "detailedReviewIsUnavailableBecauseThisComparisonExceeds": "比較がサイズ・時間・出力の上限を超えたため、詳細を表示できません。お使いのエディタの差分機能を利用してください。ドキュメントと下書きは保持されています。",
+      "detailedReviewIsUnavailableBecauseThisComparisonExceeds": "サイズ、処理時間、または出力の上限を超えたため、差分を表示できません。ファイルと編集中の内容はそのままです。差分を確認するには、お使いのエディタの比較機能を使ってください。",
       "dialog": {
-        "closeReview": "比較を閉じる",
-        "openingReview": "比較を開いています…",
+        "closeReview": "差分を閉じる",
+        "openingReview": "差分を開いています…",
         "reloadThisViewerAndTryAgain": "ビューアを再読み込みして、もう一度お試しください。"
       },
-      "lastUpdate": "前回の更新",
-      "loadDiskVersion": "保存済みの版を開く…",
+      "lastUpdate": "前回の読み込み",
+      "loadDiskVersion": "保存済みの内容を読み込む…",
       "movesBetweenChangedAreasInThisComparison": "で、この比較の変更範囲を移動できます",
       "newLine": "変更後の行番号",
       "newLineValue": "変更後の {0} 行目",
@@ -532,26 +532,26 @@
       "nextChangedArea": "次の変更範囲",
       "noNewLine": "変更後の行なし",
       "noOldLine": "変更前の行なし",
-      "noSourceChangesInThisComparison": "この比較にソースの変更はありません。",
+      "noSourceChangesInThisComparison": "ソースに差分はありません。",
       "of": "/",
       "oldLine": "変更前の行番号",
       "oldLineValue": "変更前の {0} 行目",
-      "openDocument": "ドキュメントを開く",
-      "openInDocumentValue": "ドキュメント内で開く: {0}",
+      "openDocument": "本文へ移動",
+      "openInDocumentValue": "本文へ移動：「{0}」",
       "previousArea": "← 前の範囲",
       "previousChangedArea": "前の変更範囲",
       "removed": "削除",
       "removed2": "行削除",
-      "reviewChanges": "変更を確認",
-      "reviewLatest": "最新の比較を表示",
-      "reviewedVersionIsNotOpenYetUpdateThe": "比較した版はまだ開かれていません。ドキュメントを更新すると、セクションへのリンクが使えるようになります。",
-      "seeWhatChangedOnDiskBeforeUpdatingThis": "ドキュメントを更新する前に、ディスク上の変更を確認できます。",
+      "reviewChanges": "差分",
+      "reviewLatest": "最新の差分を表示",
+      "reviewedVersionIsNotOpenYetUpdateThe": "本文はまだ更新前の内容です。ファイルを読み込み直すと、差分から本文へ移動できます。",
+      "seeWhatChangedOnDiskBeforeUpdatingThis": "再読み込みの前に、保存された変更を確認できます。",
       "source": "ソース",
       "sourceLinesInChangedArea": "変更範囲のソース行",
-      "updateCheckFailed": "更新の確認に失敗しました",
-      "updateDocument": "ドキュメントを更新",
-      "updateWaiting": "更新待ち",
-      "yourEditorDraftIsExcludedFromThisComparison": "編集中の下書きは比較に含まれません。",
+      "updateCheckFailed": "ファイルの変更を確認できませんでした",
+      "updateDocument": "再読み込み",
+      "updateWaiting": "更新あり",
+      "yourEditorDraftIsExcludedFromThisComparison": "編集中の未保存の変更は、この比較には含まれません。",
       "unchanged": "変更なし"
     },
     "scrollbar": {
@@ -568,36 +568,36 @@
       }
     },
     "updates": {
-      "aNewDocumentVersionIsAvailable": "ドキュメントの新しい版があります。",
-      "aNewDocumentVersionWillLoadAutomaticallyWhen": "操作を止めると、ドキュメントの新しい版が自動的に読み込まれます。",
-      "aNewerVersionOfThisDocumentIsReady": "このドキュメントの新しい版を開く準備ができました。",
-      "anUpdateIsReadyItWillLoadWhen": "更新の準備ができました。ファイルの変更が落ち着き、操作を止めると読み込まれます。",
-      "applyingANewDocumentVersionAutomatically": "ドキュメントの新しい版を自動的に適用しています。",
-      "ask": "確認する",
+      "aNewDocumentVersionIsAvailable": "ファイルが更新されました。",
+      "aNewDocumentVersionWillLoadAutomaticallyWhen": "操作を止めると、ファイルの最新の内容を自動で読み込みます。",
+      "aNewerVersionOfThisDocumentIsReady": "ファイルが更新されました。最新の内容を読み込めます。",
+      "anUpdateIsReadyItWillLoadWhen": "ファイルの書き込みが終わり、画面の操作が止まると自動で読み込みます。",
+      "applyingANewDocumentVersionAutomatically": "ファイルの最新の内容を自動で読み込んでいます。",
+      "ask": "確認して読み込む",
       "automatic": "自動",
-      "automaticChecksArePaused": "自動確認は一時停止中です。",
+      "automaticChecksArePaused": "ファイルの自動チェックはオフです。",
       "checkNow": "今すぐ確認",
-      "documentUpdateCheckFailedOpenDocumentUpdatesTo": "ドキュメントの更新を確認できませんでした。「ドキュメントの更新」を開いて再試行してください。",
-      "documentUpdated": "ドキュメントを更新しました。",
-      "documentUpdatesCheckFailed": "ドキュメントの更新: 確認に失敗",
-      "documentUpdatesLiveWatchUnavailable": "ドキュメントの更新: リアルタイム監視は利用できません",
-      "documentUpdatesLoadUpdate": "ドキュメントの更新: 更新を読み込む",
-      "fileChangedOnDiskLoadItToLeave": "このファイルはディスク上で変更されました。保存済みの版を開くと編集を終了します。",
-      "latestStableVersionIsBeingAppliedAutomatically": "ファイルの変更が落ち着いたため、最新の内容を自動的に読み込んでいます。",
-      "liveUpdatesUnavailable": "リアルタイム更新は利用できません",
-      "newVersionAvailable": "新しい版があります",
-      "newVersionsWaitUntilYouChooseToUpdate": "更新を選ぶまで、新しい版は読み込まれません。",
+      "documentUpdateCheckFailedOpenDocumentUpdatesTo": "ファイルの変更を確認できませんでした。「ファイルの更新」を開いて再試行してください。",
+      "documentUpdated": "ファイルの最新の内容を読み込みました。",
+      "documentUpdatesCheckFailed": "ファイルの更新：変更を確認できませんでした",
+      "documentUpdatesLiveWatchUnavailable": "ファイルの更新：自動チェックを利用できません",
+      "documentUpdatesLoadUpdate": "ファイルの更新：保存済みの内容を読み込む",
+      "fileChangedOnDiskLoadItToLeave": "ファイルが外部で更新されました。保存済みの内容を読み込むと編集を終了します。",
+      "latestStableVersionIsBeingAppliedAutomatically": "ファイルの書き込みが落ち着いたため、最新の内容を読み込んでいます。",
+      "liveUpdatesUnavailable": "ファイルの自動チェックを利用できません",
+      "newVersionAvailable": "ファイルが更新されました",
+      "newVersionsWaitUntilYouChooseToUpdate": "ファイルに変更があっても、読み込みを選ぶまでは表示中の内容が変わりません。",
       "notifications": {
-        "documentUpdated": "ドキュメントを更新しました",
-        "documentUpdatesSupportsFilesUpTo5MiB": "更新の監視に対応するファイルサイズは 5 MiB までです。",
-        "valueTheCurrentContentWasKept": "{0} 現在の内容は保持されています。"
+        "documentUpdated": "最新の内容を読み込みました",
+        "documentUpdatesSupportsFilesUpTo5MiB": "変更を確認できるのは 5 MiB 以下のファイルです。",
+        "valueTheCurrentContentWasKept": "{0} 表示中の内容はそのままです。"
       },
-      "selectTheWorkspaceAgainToCheckForUpdated": "ワークスペースを選び直して、ファイルの更新を確認してください。",
-      "title": "ドキュメントの更新",
-      "updateNow": "今すぐ更新",
-      "updatesLoadWhenTheFileIsStableAnd": "ファイルの変更が落ち着き、操作を止めると更新が読み込まれます。",
-      "updatingAnnouncement": "ドキュメントを更新しています。",
-      "updatingLabel": "ドキュメントを更新中…"
+      "selectTheWorkspaceAgainToCheckForUpdated": "ファイルの変更を確認するには、ワークスペースのフォルダを選び直してください。",
+      "title": "ファイルの更新",
+      "updateNow": "今すぐ読み込む",
+      "updatesLoadWhenTheFileIsStableAnd": "ファイルの書き込みが落ち着き、操作していないときに最新の内容を読み込みます。",
+      "updatingAnnouncement": "ファイルの最新の内容を読み込んでいます。",
+      "updatingLabel": "最新の内容を読み込み中…"
     },
     "useexplorer": {
       "selectASupportedFileFromTheFilesPanel": "ファイルパネルから対応ファイルを選んでください。"
@@ -612,44 +612,44 @@
       "next": "次の一致箇所（Enter）",
       "closeFind": "閉じる",
       "closeWorkspace": "検索を閉じる",
-      "noDocumentResults": "このドキュメントに一致する箇所はありません。",
+      "noDocumentResults": "このドキュメント内に一致する箇所はありません。",
       "findLimited": "一致箇所の一部のみ表示しています。検索条件を絞り込んでください。",
       "placeholder": "ファイルの内容を検索…",
-      "sourceScope": "未保存の下書きを含むファイルの内容が対象です。",
-      "chooseWorkspace": "このフォルダの一覧を取得できませんでした。検索するフォルダを選んでください。",
+      "sourceScope": "ファイルの内容を検索します。編集中の未保存の変更も対象です。",
+      "chooseWorkspace": "ファイル一覧を取得できませんでした。検索するフォルダを選んでください。",
       "chooseFolder": "フォルダを選択",
-      "waitForScan": "ファイルのスキャンを待っています…",
+      "waitForScan": "ファイル一覧を取得中…",
       "stop": "検索を停止",
       "progress": {
-        "other": "{count} 件一致 · {scanned}/{total} ファイルを検索中…"
+        "other": "{count} 件一致 · {scanned}/{total} ファイルを確認中…"
       },
       "summary": {
-        "other": "{count} 件一致 · {scanned}/{total} ファイルを検索済み"
+        "other": "{count} 件一致 · {scanned}/{total} ファイルを確認済み"
       },
       "startTyping": "検索する文字列を入力してください。",
       "searchAgain": "再検索",
-      "partial": "検索は未完了です。停止、スキャン・検索の上限到達、またはファイルのスキップ（{skipped} 件）が発生しました。条件を絞り込むか、再検索してください。",
+      "partial": "一部のファイルを検索できませんでした（スキップ：{skipped} 件）。検索を停止したか、スキャンまたは検索の上限に達した可能性があります。条件を絞るか、再検索してください。",
       "failed": "検索に失敗しました。再検索してください。",
-      "noPartialResults": "ここまでに検索したファイルに一致する箇所はありません。",
-      "noWorkspaceResults": "このフォルダに一致する箇所はありません。別の文字列をお試しください。",
+      "noPartialResults": "検索できた範囲では、一致する箇所はありませんでした。",
+      "noWorkspaceResults": "このフォルダ内に一致する箇所はありません。別の文字列でお試しください。",
       "unsaved": "未保存",
       "resultLocation": "{path}、{line} 行目、{column} 列目",
       "stale": "このファイルは変更されています。再検索して結果を更新してください。",
       "openFailed": "この検索結果を開けませんでした。もう一度お試しください。",
-      "sourceTitle": "ソース内の一致箇所",
+      "sourceTitle": "ソースで検索結果を表示",
       "line": "{line} 行目",
-      "sourceExplanation": "表示中のドキュメントでは、この一致箇所の位置を正確に特定できませんでした。ソース内の正確な位置を下に強調表示しています。",
+      "sourceExplanation": "プレビューで一致箇所を表示できなかったため、ソース内で該当箇所を強調表示しています。",
       "resultsScrollbar": "検索結果のスクロールバー",
       "inFolder": "フォルダ内を検索",
-      "folderListPartial": "現在のフォルダの一覧のみ利用できます。サブフォルダが含まれていない可能性があります。スキップしたファイル: {skipped}。",
+      "folderListPartial": "現在取得できているファイル一覧を検索します。サブフォルダの一部が対象外の場合があります（スキップ：{skipped} 件）。",
       "clearQuery": "検索語をクリア",
-      "matchOptions": "検索の一致条件",
+      "matchOptions": "検索オプション",
       "matchCase": "大文字と小文字を区別",
-      "wholeWord": "単語単位で検索",
-      "matchDiacritics": "アクセント記号を区別",
+      "wholeWord": "単語全体に一致",
+      "matchDiacritics": "濁点・半濁点やアクセント記号を区別",
       "updating": "結果を更新中…",
       "outdatedResults": "前回の検索結果です。再検索すると更新されます。",
-      "cachedScope": "キャッシュ済みのファイル内容も含まれます。再検索すると最新のファイルを読み込みます。",
+      "cachedScope": "ファイルの内容は前回の読み込み時点のものを含みます。再検索すると最新の内容を確認できます。",
       "updatingProgress": "結果を更新中… {scanned}/{total} ファイルを確認済み。"
     }
   },
@@ -770,7 +770,7 @@
         "quota": "設定の保存領域がいっぱいです。前回の設定は保持されています。",
         "rate": "短時間に保存が繰り返されています。しばらくしてからお試しください。",
         "pending": "設定の同期中か、保存を確認できていません。少し待ってから再試行してください。",
-        "cached": "Chrome の同期が完了するまで、前回の完全な設定を表示しています。新しい変更はまだ保存できません。",
+        "cached": "Chrome の同期が終わるまで、最後に保存できた設定を表示します。同期が終わってから変更を保存してください。",
         "unavailable": "設定の保存領域を利用できません。"
       }
     },
@@ -883,9 +883,9 @@
         "missingRenderTargetElement": "描画先の要素がありません。"
       },
       "review": {
-        "calculateChangesCloseThisReviewAndTryAgain": "変更を計算できませんでした。比較を閉じて、もう一度お試しください。",
+        "calculateChangesCloseThisReviewAndTryAgain": "差分を表示できませんでした。この画面を閉じて、もう一度お試しください。",
         "dialog": {
-          "openReview": "比較を開けませんでした"
+          "openReview": "差分を開けませんでした"
         }
       },
       "shikiHighlighter": {
@@ -893,14 +893,14 @@
         "missingShikiThemeModuleForValue": "「{0}」の Shiki テーマモジュールがありません。"
       },
       "watch": {
-        "readTheFileTheCurrentContentWasKept": "ファイルを読み取れませんでした。現在の内容は保持されています。ファイルへのアクセスを確認して再試行してください。"
+        "readTheFileTheCurrentContentWasKept": "ファイルを読み取れませんでした。表示中の内容はそのままです。ファイルへのアクセスを確認してから再試行してください。"
       }
     }
   },
   "options": {
     "about": {
-      "aLocalFirstViewerAndEditorForMarkdown": "ローカルでの利用を中心に設計された、Markdown と関連ファイルのビューア兼エディタです。",
-      "browseSiblingDocumentsOrOpenALocalWorkspace": "同じフォルダのドキュメントを参照したり、ローカルのワークスペースを開いたりできます。",
+      "aLocalFirstViewerAndEditorForMarkdown": "パソコンにある Markdown や関連ファイルを開けるビューアです。Markdown の編集もできます。",
+      "browseSiblingDocumentsOrOpenALocalWorkspace": "同じフォルダのファイルを見たり、フォルダをワークスペースとして開いたりできます。",
       "developmentBuild": "開発版",
       "extensionInformation": "拡張機能の情報",
       "heading": "Markdown Plus について",
@@ -920,21 +920,21 @@
         },
         "support": {
           "description": "使い方の相談や、再現できる不具合の報告はこちら。",
-          "label": "問題を報告"
+          "label": "不具合や使い方の相談"
         },
         "website": {
           "description": "Markdown Plus の公式サイトを開きます。",
           "label": "ウェブサイト"
         }
       },
-      "localFirstByDesign": "ローカルで使うための設計",
+      "localFirstByDesign": "ファイルは端末内で処理",
       "metadata": {
         "chromeExtension": "Chrome 拡張機能",
         "manifestVersion": "Manifest V{0}",
         "minimumChromeVersion": "Chrome {0}+"
       },
       "openSource": "オープンソース",
-      "optInToEditingWithExactFileVerification": "元のファイルを確認したうえで、安全な編集と保存を有効にできます。",
+      "optInToEditingWithExactFileVerification": "エディタを有効にし、元のファイルを選ぶと、編集して保存できます。",
       "product": "製品",
       "projectSupport": "プロジェクトとサポート",
       "readThePrivacyPolicy": "プライバシーポリシーを読む",
@@ -945,23 +945,23 @@
       "yourDocumentsAreProcessedInChromeAndAre": "ドキュメントは Chrome 内で処理され、開発者が運営するサービスには送信されません。端末内のデータはこの端末に保存され、設定は Chrome 経由で同期される場合があります。"
     },
     "advanced": {
-      "chooseJSON": "JSON を選択",
-      "downloadTheCompleteNormalizedSettingsObjectAsJSON": "正規化された設定全体を JSON としてダウンロードします。",
+      "chooseJSON": "JSON ファイルを選択",
+      "downloadTheCompleteNormalizedSettingsObjectAsJSON": "現在の設定をすべて JSON ファイルに保存します。",
       "exportJSON": "JSON をエクスポート",
       "exportSettings": "設定をエクスポート",
       "exporting": "エクスポート中…",
-      "fileIsFullyParsedAndValidatedBeforeAny": "設定を保存する前に、ファイル全体を解析して検証します。",
+      "fileIsFullyParsedAndValidatedBeforeAny": "ファイルの内容をすべて確認し、問題がなければ設定に反映します。",
       "importSettings": "設定をインポート",
       "importing": "インポート中…",
-      "largeDocumentLoads": "大きなドキュメントの読み込み",
+      "largeDocumentLoads": "大きなファイルの表示",
       "largerFilesUseMoreMemoryAndMayTake": "大きなファイルはメモリを多く使い、表示に時間がかかる場合があります。変更は次にドキュメントを開くときに適用され、現在のドキュメントは再読み込みされません。",
-      "limitExpensiveDocumentLoadsMoveSettingsBetweenBrowsers": "負荷の高いドキュメントの読み込みを制限したり、設定を別のブラウザに移したり、初期値に戻したりできます。",
-      "maximumUTF8SizeForStandaloneTxtSql": "ビューアで個別に開く .txt、.sql、.dbml、.mermaid ファイルの UTF-8 サイズの上限です。Markdown ドキュメントには影響しません。",
+      "limitExpensiveDocumentLoadsMoveSettingsBetweenBrowsers": "表示するファイルのサイズ上限や、設定のバックアップ、インポート、リセットを管理します。",
+      "maximumUTF8SizeForStandaloneTxtSql": "単独で開く .txt、.sql、.dbml、.mermaid ファイル（UTF-8）のサイズ上限です。Markdown には適用されません。",
       "resetAllSettings": "すべての設定をリセット",
       "resetToDefault": "初期値に戻す",
       "resetting": "リセット中…",
-      "resourcesRecovery": "リソースと復元",
-      "restoreGeneralReaderEditorPluginsFilesWorkspacePrivacy": "全般、閲覧、エディタ、プラグイン、ファイルとワークスペース、プライバシー、ドキュメントのリソース設定を初期値に戻します。最近使ったファイルの履歴は別途消去してください。",
+      "resourcesRecovery": "サイズ上限と設定の管理",
+      "restoreGeneralReaderEditorPluginsFilesWorkspacePrivacy": "Markdown Plus の設定をすべて初期値に戻します。最近使ったファイルの履歴は残ります。",
       "title": "詳細設定"
     },
     "documentTitle": "Markdown Plus の設定",
@@ -969,24 +969,24 @@
       "connectFoldersAndFilesWithHierarchyLinesChanges": "フォルダとファイルの階層を線で表示します。変更はすぐに反映されます。",
       "customizeTheFileTreeAndWorkspaceBehaviorScan": "ファイルツリーとワークスペースの動作を設定します。スキャンの上限は、次のスキャンまたは一覧更新時に適用されます。",
       "excludeFilesAndFoldersIgnoredByNestedGitignore": "ワークスペースのスキャン時に、サブフォルダ内を含む .gitignore のルールに従ってファイルとフォルダを除外します。",
-      "higherLimitsCanMakeLargeWorkspaceScansSlower": "上限を大きくすると、大規模なワークスペースのスキャンが遅くなり、メモリ使用量も増える場合があります。値を変えても、実行中のスキャンが自動的に最初からやり直されることはありません。",
-      "howManyFolderLevelsToScanBelowThe": "選択したルートから何階層下までスキャンするかを指定します。0 にするとルートのみが対象です。",
+      "higherLimitsCanMakeLargeWorkspaceScansSlower": "上限を上げると、フォルダのスキャンに時間がかかり、メモリ使用量が増えることがあります。変更は次のスキャンから適用されます。",
+      "howManyFolderLevelsToScanBelowThe": "選んだフォルダから何階層下まで調べるかを指定します。0 にすると、そのフォルダ直下のファイルだけが対象になります。",
       "largeWorkspaceScans": "大規模なワークスペースのスキャン",
       "navigationScanning": "ファイルの参照とスキャン",
-      "reopenTheLastFileBackedWorkspaceWhenA": "新しいビューアを開いたときに、前回のファイルベースのワークスペースを復元します。オフにしても、現在のワークスペースは閉じません。",
+      "reopenTheLastFileBackedWorkspaceWhenA": "新しいビューアを開くときに、前回使ったワークスペースを復元します。オフにしても、いま開いているワークスペースはそのままです。",
       "resetSectionToDefaults": "このセクションを初期値に戻す",
       "respectGitignoreFiles": ".gitignore に従う",
       "restoreLastWorkspace": "前回のワークスペースを復元",
       "showTreeIndentGuides": "ツリーのガイド線を表示",
-      "stopIndexingAfterThisManySupportedDocumentsHave": "対応するドキュメントがこの数に達すると、一覧への登録を停止します。",
+      "stopIndexingAfterThisManySupportedDocumentsHave": "対応するファイルが指定した件数に達すると、一覧への追加を止めます。",
       "stopTheScanAfterThisManyFoldersHave": "この数のフォルダを調べるとスキャンを停止します。",
       "title": "ファイルとワークスペース"
     },
     "general": {
       "behavior": "動作",
-      "chooseHowToHandleChangesToTheOpen": "開いているドキュメントの変更をどう扱うか選びます。テキスト、図、画像が対象です。編集中の内容が更新によって自動的に置き換えられることはありません。",
-      "chooseMarkdownPlusDetailsThenEnableAllowAccess": " を開き、Markdown Plus →「詳細」→「ファイルの URL へのアクセスを許可する」をオンにしてください。",
-      "chromeControlsThisPermissionIfAccessIsBlocked": "この権限は Chrome が管理しています。アクセスが許可されていない場合は、",
+      "chooseHowToHandleChangesToTheOpen": "開いているテキスト、図、画像が別のアプリなどで更新されたときの動作を選びます。編集中の内容が自動で上書きされることはありません。",
+      "chooseMarkdownPlusDetailsThenEnableAllowAccess": " を開き、Markdown Plus の「詳細」で「ファイルの URL へのアクセスを許可する」をオンにしてください。",
+      "chromeControlsThisPermissionIfAccessIsBlocked": "ローカルファイルを開くには、Chrome 側でアクセスを許可する必要があります。未許可の場合は、",
       "chromeExtensions": "chrome://extensions",
       "controlMarkdownPlusActivationAndViewerBehavior": "Markdown Plus の有効・無効とビューアの動作を設定します。",
       "enabled": {
@@ -994,10 +994,10 @@
         "label": "Markdown Plus を有効にする"
       },
       "fileAccess": {
-        "label": "ファイル URL へのアクセス"
+        "label": "ローカルファイルへのアクセス"
       },
       "language": {
-        "description": "設定、ポップアップ、ビューアの表示言語を選びます。ドキュメントの内容は元の言語のままです。",
+        "description": "設定、ポップアップ、ビューアの言語を選びます。ファイルの内容は変わりません。",
         "label": "表示言語"
       },
       "scrollbars": {
@@ -1006,7 +1006,7 @@
       },
       "statistics": {
         "description": "Markdown ドキュメントの上部に、単語数、文字数（スペースを含む）、読了時間の目安を表示します。",
-        "label": "ドキュメントの統計を表示"
+        "label": "単語数や文字数を表示"
       },
       "title": "全般"
     },
@@ -1025,8 +1025,8 @@
     "notifications": {
       "activeThemeUpdated": "使用中のテーマを更新しました。",
       "allSettingsResetToDefaults": "すべての設定を初期値に戻しました。",
-      "checkTheHighlightedField": "強調表示された項目を確認してください。",
-      "checkTheHighlightedFields": "強調表示された項目を確認してください。",
+      "checkTheHighlightedField": "強調表示された項目を見直してください。",
+      "checkTheHighlightedFields": "強調表示された項目を見直してください。",
       "clearingRecentFiles": "最近使ったファイルの一覧を消去中…",
       "customThemeCreated": "カスタムテーマを作成しました。",
       "customThemeDeleted": "カスタムテーマを削除しました。",
@@ -1044,7 +1044,7 @@
       "interfaceLanguageUpdated": "表示言語を変更しました。",
       "loadingSettings": "設定を読み込み中…",
       "recentFileHistoryClearedFromThisDevice": "この端末の最近使ったファイルの履歴を消去しました。",
-      "recentFileHistoryDisabledExistingEntriesWereKept": "最近使ったファイルの記録をオフにしました。既存の履歴は保持されています。",
+      "recentFileHistoryDisabledExistingEntriesWereKept": "新しい履歴の記録を停止しました。これまでの履歴は残っています。",
       "recentFileHistoryEnabled": "最近使ったファイルの記録をオンにしました。",
       "recentFileRetentionSavedTheLimitAppliesOn": "最近使ったファイルの保存件数を変更しました。次に履歴を開くときに適用されます。",
       "settingsAreUpToDate": "設定は最新です。",
@@ -1052,22 +1052,22 @@
       "settingsImportedAndSaved": "設定をインポートして保存しました。",
       "treeIndentGuidesSavedOpenViewersUpdateImmediately": "ツリーのガイド線設定を保存しました。開いているビューアにすぐ反映されます。",
       "validatingSettingsFile": "設定ファイルを検証中…",
-      "watchModeUpdated": "更新の監視モードを変更しました。"
+      "watchModeUpdated": "ファイルの更新設定を変更しました。"
     },
     "optionsActions": {
-      "clearAllRecentFilePathsStoredByMarkdown": "Markdown Plus がこの端末に記録した、最近使ったファイルのパスをすべて消去しますか？この操作は取り消せません。元のファイルは削除されません。",
-      "resetAllMarkdownPlusSettingsToTheirDefaults": "Markdown Plus の設定をすべて初期値に戻しますか？閲覧、エディタ、プラグイン、エクスプローラーの設定が対象です。",
+      "clearAllRecentFilePathsStoredByMarkdown": "この端末の「最近使ったファイル」の履歴をすべて消去しますか？履歴は元に戻せません。ファイル自体は残ります。",
+      "resetAllMarkdownPlusSettingsToTheirDefaults": "Markdown Plus の設定をすべて初期値に戻しますか？最近使ったファイルの履歴は残ります。",
       "settingsFilesMustBeSmallerThan1MiB": "設定ファイルは 1 MiB 未満にしてください。"
     },
     "privacy": {
       "clearRecentFiles": "最近使ったファイルの履歴を消去",
       "clearRecentFilesNow": "履歴を今すぐ消去",
       "clearing": "消去中…",
-      "controlWhetherMarkdownPlusRemembersLocalDocumentsAnd": "ローカルドキュメントの履歴を記録するかどうかと、保存する件数を設定します。",
-      "keepOnlyTheNewestEntriesAfterTheNext": "次に履歴を開くときに、新しい項目だけを上限まで残します。",
+      "controlWhetherMarkdownPlusRemembersLocalDocumentsAnd": "最近使ったファイルを履歴に残すかどうかと、残す件数を設定します。",
+      "keepOnlyTheNewestEntriesAfterTheNext": "次に履歴を開いたとき、新しい順に指定した件数だけ残します。",
       "localData": "ローカルデータ",
-      "recentFileURLsContainLocalPathsTheyAre": "最近使ったファイルの URL にはローカルのパスが含まれます。同期される設定とは別に、この端末の拡張機能のローカル領域にのみ保存されます。",
-      "rememberLocalMarkdownFilesSoTheyCanBe": "ローカル Markdown ファイルを記録し、ポップアップから開き直せるようにします。オフにしても既存の履歴は消去されず、新しい記録の追加だけを停止します。",
+      "recentFileURLsContainLocalPathsTheyAre": "履歴にはファイルの保存場所が含まれます。履歴はこの端末にだけ保存され、Chrome の設定同期の対象にはなりません。",
+      "rememberLocalMarkdownFilesSoTheyCanBe": "最近開いた Markdown ファイルを履歴に残し、ポップアップから開き直せるようにします。オフにすると新しい履歴の追加を止めます。これまでの履歴は残ります。",
       "saveRecentFiles": "最近使ったファイルを記録",
       "title": "プライバシーとデータ"
     },
@@ -1080,8 +1080,8 @@
         "center": "中央",
         "dimming008": "暗さ（0〜0.8）",
         "endColor": "終点の色",
-        "fillCanvas": "領域全体を埋める",
-        "fitWithinCanvas": "領域内に収める",
+        "fillCanvas": "全面に表示",
+        "fitWithinCanvas": "画像全体を表示",
         "followSystem": "システムに合わせる",
         "gradient": "グラデーション",
         "imageFile": "画像ファイル",
@@ -1100,31 +1100,31 @@
         "still": "静止",
         "storedOnThisDevice": "この端末に保存",
         "themeColorOnly": "テーマの色のみ",
-        "tileTheImageInsteadOfShowingOneCanvas": "画像を 1 枚だけ表示する代わりに、タイル状に繰り返して表示します。",
+        "tileTheImageInsteadOfShowingOneCanvas": "同じ画像をタイル状に敷き詰めます。",
         "top": "上"
       },
       "colors": {
         "borders": "枠線",
         "contentSurface": "本文の背景",
-        "documentText": "ドキュメントの文字",
+        "documentText": "本文の文字",
         "headings": "見出し",
-        "inlineFallbackCodeBackground": "インラインコード・未ハイライトコードの背景",
-        "inlineFallbackCodeText": "インラインコード・未ハイライトコードの文字",
+        "inlineFallbackCodeBackground": "インラインコード・色分けなしのコードの背景",
+        "inlineFallbackCodeText": "インラインコード・色分けなしのコードの文字",
         "interfaceText": "操作画面の文字",
         "links": "リンク",
         "mutedText": "補助テキスト",
         "pageBackground": "ページの背景",
         "panelSurface": "パネルの背景",
         "valueColorPicker": "{0} のカラーピッカー",
-        "valueHexValue": "{0} の 16 進数値"
+        "valueHexValue": "{0} の HEX カラーコード"
       },
       "editor": {
         "backToThemes": "← テーマに戻る",
         "background": "背景",
         "baseTheme": "基本テーマ",
-        "buildAReusableReaderThemeChangesStayIn": "繰り返し使える閲覧テーマを作成します。保存するまで、変更は下書きとして保持されます。",
-        "buildTheSceneBehindTheViewerAndTune": "ビューアの背景を作り、読みやすさを調整します。",
-        "chooseTheSyntaxColorsUsedForRenderedCode": "コードブロックの表示に使うシンタックスカラーを選びます。",
+        "buildAReusableReaderThemeChangesStayIn": "閲覧画面の色や背景を好みに合わせて調整できます。保存するまで、変更はプレビューにだけ反映されます。",
+        "buildTheSceneBehindTheViewerAndTune": "背景の色や画像を選び、本文が読みやすいように調整します。",
+        "chooseTheSyntaxColorsUsedForRenderedCode": "閲覧時にコードブロックをどの配色で表示するか選びます。",
         "codeHighlighting": "コードハイライト",
         "colors": "色",
         "createCustomTheme": "カスタムテーマを作成",
@@ -1136,48 +1136,48 @@
         "nameTheThemeAndChooseTheBuiltIn": "テーマに名前を付け、元にする組み込みテーマを選びます。",
         "newDraft": "新しい下書き",
         "noChanges": "変更なし",
-        "replacesTheColorsInSection02CodeHighlighting": "セクション 02 の色を置き換えます。コードハイライトもこのテーマに従いますが、下で個別に変更できます。",
+        "replacesTheColorsInSection02CodeHighlighting": "基本テーマを変えると「色」の設定が置き換わります。コードの配色も切り替わりますが、下で個別に選べます。",
         "resetsColors": "色をリセット",
         "savingTheme": "テーマを保存中…",
         "shownInTheThemePickerAndPopup": "テーマ選択画面とポップアップに表示されます。",
         "themeName": "テーマ名",
         "themeStudio": "テーマエディタ",
-        "tuneSemanticColorsSoTheViewerStaysVisually": "各要素の色を調整して、ビューアに統一感を持たせます。インラインコード・未ハイライトコードの色は、セクション 03 のシンタックステーマには影響しません。",
+        "tuneSemanticColorsSoTheViewerStaysVisually": "本文や見出し、リンク、パネルなどの色を個別に調整できます。ハイライトされたコードブロックの配色は「コードハイライト」で設定します。",
         "unsavedChanges": "未保存の変更"
       },
       "library": {
-        "activeReaderTheme": "使用中の閲覧テーマ",
+        "activeReaderTheme": "閲覧時のテーマ",
         "activeTheme": "使用中のテーマ",
         "addCustomTheme": "カスタムテーマを追加",
         "appearance": "外観",
         "builtInThemes": "組み込みテーマ",
-        "chooseTheReaderThemeInUseThenManage": "閲覧用のテーマを選び、繰り返し使えるカスタムテーマを管理します。",
+        "chooseTheReaderThemeInUseThenManage": "閲覧時のテーマを選んだり、カスタムテーマを管理したりできます。",
         "createOneFromYourActiveThemeThenAdjust": "使用中のテーマをもとに作成し、テーマエディタで色や背景を調整できます。",
         "createYourFirstTheme": "最初のテーマを作成",
         "customThemesCanBeSelectedInBothSettings": "カスタムテーマは設定とポップアップの両方で選べます。",
         "customThemesDeleteOneBeforeCreatingAnother": "個のカスタムテーマまで保存できます。新しく作るには、既存のテーマを削除してください。",
         "deleteValueThisCannotBeUndoneValue": "「{0}」を削除しますか？この操作は取り消せません。{1}",
-        "gradientBackground": "グラデーションの背景",
+        "gradientBackground": "グラデーション背景",
         "itIsActiveSoValueWillBecomeActive": " 現在使用中のため、代わりに {0} が有効になります。",
-        "localImageBackground": "ローカル画像の背景",
+        "localImageBackground": "画像の背景",
         "myTheme": "マイテーマ",
         "myThemes": "マイテーマ",
         "noCustomThemesYet": "カスタムテーマはまだありません",
         "selectionIsAlsoShownInTheExtensionPopup": "この選択は拡張機能のポップアップにも表示されます。",
         "solidBackground": "単色の背景",
-        "themeColorBackground": "テーマ色の背景",
+        "themeColorBackground": "テーマの色を使った背景",
         "useTheme": "このテーマを使う",
         "youHaveReachedTheLimitOf": "保存数の上限に達しました。"
       },
       "preview": {
-        "aCalmReadingSpaceForIdeasSnippetsAnd": "アイデアやコードの断片、",
+        "aCalmReadingSpaceForIdeasSnippetsAnd": "アイデアやコードの断片を、",
         "accent": "アクセント",
         "base": "基本:",
         "code": "コード:",
-        "designNotesThatFeelLikeHome": "自分らしいデザインノート。",
+        "designNotesThatFeelLikeHome": "ひとつのノートに。",
         "details": "詳細",
         "docs": "docs",
-        "everyValidChangeAppearsHereInstantlySavingIs": "有効な変更はすぐにここへ反映されます。保存は不要です。",
+        "everyValidChangeAppearsHereInstantlySavingIs": "設定を変えると、保存前でもここで見た目を確認できます。",
         "examples": "サンプル",
         "focus": "フォーカス",
         "guideMd": "guide.md",
@@ -1196,14 +1196,14 @@
         "theSmallestDetailsMakeTheBiggestDifference": "「小さなこだわりが、大きな違いを生む。」",
         "token": "色の要素",
         "untitledTheme": "名前のないテーマ",
-        "usefulLinks": "便利なリンクを読みやすく"
+        "usefulLinks": "参考リンク"
       },
       "syntax": {
-        "appliesToRenderedFencedCodeAndSQLDocuments": "コードブロックと SQL ドキュメントの表示に適用されます。Markdown エディタでは独自のハイライトを使用します。",
+        "appliesToRenderedFencedCodeAndSQLDocuments": "閲覧時のコードブロックと SQL ファイルに適用されます。Markdown エディタでは別の配色を使います。",
         "darkThemes": "ダークテーマ",
         "followBaseTheme": "基本テーマに合わせる (",
         "lightThemes": "ライトテーマ",
-        "renderedCodeTheme": "表示コードのシンタックステーマ"
+        "renderedCodeTheme": "閲覧時のコード配色"
       },
       "title": "テーマ"
     },
@@ -1249,8 +1249,8 @@
       "warning": "警告"
     },
     "anchorHeading": {
-      "copyLinkToThisSection": "このセクションへのリンクをコピー",
-      "copySectionLinkClick": "セクションへのリンクをコピー（クリック）"
+      "copyLinkToThisSection": "この見出しへのリンクをコピー",
+      "copySectionLinkClick": "クリックして見出しへのリンクをコピー"
     },
     "colorPreview": {
       "copyColorValue": "色 {0} をコピー"
@@ -1261,28 +1261,28 @@
   },
   "popup": {
     "editor": {
-      "editingIsOffByDefaultWhenEnabledMarkdown": "編集は初期状態ではオフです。オンにすると、編集を始める前に元のファイルを選択して確認するよう求められます。",
+      "editingIsOffByDefaultWhenEnabledMarkdown": "初期状態では編集はオフです。オンにすると、最初に元のファイルを選んでから編集できます。",
       "editorFontSize": "エディタの文字サイズ",
       "enableEditor": "エディタを有効にする",
-      "enableExperimentalEditor": "実験的エディタを有効にする",
-      "experimentalEditor": "実験的エディタ",
+      "enableExperimentalEditor": "エディタを有効にする（試験機能）",
+      "experimentalEditor": "エディタ（試験機能）",
       "lineNumbers": "行番号",
-      "optInToEditingLocalMarkdownFiles": "ローカル Markdown ファイルの編集を有効にします。",
+      "optInToEditingLocalMarkdownFiles": "パソコンにある Markdown ファイルを編集できます。",
       "resetEditorPreferences": "エディタ設定をリセット",
       "resetEditorPreferencesToDefaultValues": "エディタ設定を初期値に戻しますか？",
       "tabSize": "タブ幅",
-      "tabSizeRange": "2〜8 スペース",
-      "wordWrap": "折り返し"
+      "tabSizeRange": "空白 2〜8 文字分",
+      "wordWrap": "長い行を折り返す"
     },
     "fileAccess": {
-      "allowAccessToLocalFiles": "ローカルファイルへのアクセスを許可",
-      "checkingFileAccess": "ファイルアクセスを確認中",
+      "allowAccessToLocalFiles": "ローカルファイルを開くには許可が必要です",
+      "checkingFileAccess": "アクセス許可を確認中…",
       "confirmingWhetherMarkdownPlusCanOpenLocalFiles": "Markdown Plus でローカルファイルを開けるか確認しています。",
       "enableAllowAccessToFileURLs": "「ファイルの URL へのアクセスを許可する」をオンにしてください。",
-      "fileAccessIsReady": "ファイルアクセスの準備完了",
-      "fileAccessStatusUnavailable": "ファイルアクセスの状態を確認できません",
-      "openChromeExtensions": "chrome://extensions を開きます。",
-      "selectMarkdownPlusDetails": "Markdown Plus →「詳細」を選びます。"
+      "fileAccessIsReady": "ローカルファイルを開けます",
+      "fileAccessStatusUnavailable": "アクセス許可の状態を確認できません",
+      "openChromeExtensions": "Chrome の拡張機能ページ（chrome://extensions）を開きます。",
+      "selectMarkdownPlusDetails": "Markdown Plus の「詳細」を開きます。"
     },
     "footer": {
       "about": "製品情報",
@@ -1304,9 +1304,9 @@
       "quickSettingsCouldNotBeLoaded": "クイック設定を読み込めませんでした"
     },
     "plugins": {
-      "aCleanerCursorLikeLayoutPoweredByELK": "ELK による、Cursor に似たすっきりしたレイアウト。",
+      "aCleanerCursorLikeLayoutPoweredByELK": "ELK を使った、Cursor 風のすっきりしたレイアウト。",
       "beautiful": "Beautiful",
-      "broadestMermaidSyntaxSupportAndTheSafestDefault": "Mermaid 構文への対応が最も広く、標準の選択肢として安心して使えます。",
+      "broadestMermaidSyntaxSupportAndTheSafestDefault": "Mermaid の構文を幅広くカバーする標準の描画エンジンです。",
       "cursorLike": "Cursor 風",
       "i": "i",
       "items": {
@@ -1339,18 +1339,18 @@
           "label": "GitHub アラート"
         },
         "math": {
-          "hint": "必要に応じて、KaTeX で LaTeX 形式の数式を表示します。",
+          "hint": "LaTeX 形式の数式を KaTeX で読みやすく表示します。",
           "label": "数式（KaTeX）",
           "version": "対応構文: @mdit/plugin-katex 0.25.2、KaTeX 0.16.47。"
         },
         "mermaid": {
           "hint": "Mermaid コードブロックを図として表示し、エクスポートできます。",
-          "label": "Mermaid 図",
+          "label": "Mermaid の図",
           "version": "対応構文: Mermaid 11.17.2 または Beautiful Mermaid 1.1.3。"
         },
         "tableEnhance": {
           "hint": "幅の広い表を横スクロールできるようにし、見た目を整えます。",
-          "label": "表の表示改善"
+          "label": "表を見やすく表示"
         },
         "taskList": {
           "hint": "GitHub 形式のタスクリストを、読み取り専用のチェックボックス付きで表示します。",
@@ -1363,7 +1363,7 @@
     },
     "reader": {
       "aboutFontFamily": "フォントについて",
-      "aboutLineHeight": "行の高さについて",
+      "aboutLineHeight": "行間について",
       "contentWidth": {
         "label": "本文の幅"
       },
@@ -1390,7 +1390,7 @@
         "label": "文字サイズ"
       },
       "lineHeight": {
-        "label": "行の高さ"
+        "label": "行間"
       },
       "outline": {
         "label": "目次を表示"
@@ -1398,8 +1398,8 @@
       "resetReaderUI": "閲覧設定をリセット",
       "resetReaderUISettingsToDefaultValues": "閲覧画面の設定を初期値に戻しますか？",
       "theme": "テーマ",
-      "unitlessLineSpacingMultiplierEG17": "文字サイズに対する行間の倍率です（例: 1.7 ≈ 170%）。単位はなく、ピクセルではありません。",
-      "usesFontsInstalledOnYourSystemPresetsList": "端末にインストールされたフォントを使用します。最初の候補がない場合に備え、各プリセットには代替フォントも設定されています。"
+      "unitlessLineSpacingMultiplierEG17": "行の高さを文字サイズに対する倍率で指定します。たとえば 1.7 は文字サイズの 170% です。",
+      "usesFontsInstalledOnYourSystemPresetsList": "この端末にインストール済みのフォントを使います。指定したフォントがない場合は、次の候補に切り替わります。"
     },
     "tabs": {
       "editor": {
@@ -1415,8 +1415,8 @@
         "title": "Markdown の機能"
       },
       "reader": {
-        "label": "閲覧",
-        "title": "閲覧時の表示"
+        "label": "表示",
+        "title": "表示の設定"
       }
     }
   },
@@ -1426,7 +1426,7 @@
       "tabsAPIIsUnavailable": "タブ API を利用できません。"
     },
     "messageRouter": {
-      "enableAllowAccessToFileURLsForMarkdown": "Markdown Plus の「ファイルの URL へのアクセスを許可する」をオンにしてください（chrome://extensions → この拡張機能 →「詳細」）。"
+      "enableAllowAccessToFileURLsForMarkdown": "ローカルファイルを開くには、Chrome の拡張機能ページ（chrome://extensions）で Markdown Plus の「詳細」を開き、「ファイルの URL へのアクセスを許可する」をオンにしてください。"
     },
     "offscreenFetch": {
       "chromeOffscreenIsNotAvailableChrome109Required": "chrome.offscreen を利用できません（Chrome 109 以降が必要です）。",

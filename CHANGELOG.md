@@ -1,5 +1,13 @@
 # Release notes
 
+## 1.0.1.1 — Japanese interface improvements
+
+- Clarify how to grant Chrome access to local files and choose the original file before editing.
+- Use familiar Japanese labels in Settings, the popup, the table of contents, search, and change review. Editor prompts explain when unsaved edits will be lost.
+- Align the Japanese Chrome Web Store description and illustrated guide with the updated interface.
+
+See the [Japanese release notes](site/ja/releases/index.html#v1-0-1-1) and the [Chrome Web Store release record](docs/chrome-web-store/release-1.0.1.1.md).
+
 ## 1.0.1 — Search and more interface languages
 
 Released on **November 10, 2026** on Chrome Web Store. See the [1.0.1 release record](docs/chrome-web-store/release-1.0.1.md) for package metadata.

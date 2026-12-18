@@ -59,7 +59,7 @@ Use Markdown Plus for project documentation, personal notes, study material, or 
 - **Back up preferences** — Export and restore settings and custom-theme definitions as JSON; background images are excluded.
 - **Choose your interface language** — English, Vietnamese, Simplified Chinese, Spanish, German, Japanese, or Romanian.
 
-Available in **1.0.1 on Chrome Web Store**:
+Available since **1.0.1**:
 
 - **Find in a document** — Search text in the reading surface with case, whole-word, and diacritic matching.
 - **Search across files** — Search supported text files in the current folder/workspace, including the active unsaved draft.
@@ -84,11 +84,13 @@ Requires **Google Chrome 116 or newer**.
 
 ## Release notes
 
+**1.0.1.1 — Japanese interface improvements.** Clearer instructions for opening local files and editing, with more familiar labels for search and change review. [日本語のリリースノート](https://thaibalong7.github.io/markdown-viewer-chrome-extension/ja/releases/#v1-0-1-1) · [日本語の使い方ガイド](https://thaibalong7.github.io/markdown-viewer-chrome-extension/ja/guide/)
+
 **1.0.1 — Search and more interface languages.** Released November 10, 2026. Find in a document, search across workspace text files, and use Spanish, German, Japanese, or Romanian alongside English, Vietnamese, and Simplified Chinese.
 
 See [release notes and known limitations](CHANGELOG.md) or the [website release notes](https://thaibalong7.github.io/markdown-viewer-chrome-extension/releases/).
 
-Find and workspace search are available in Markdown Plus 1.0.1 on Chrome Web Store.
+Find and workspace search are available since Markdown Plus 1.0.1.
 
 ## Reader controls
 

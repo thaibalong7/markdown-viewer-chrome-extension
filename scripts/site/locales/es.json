@@ -358,6 +358,8 @@
   "releases.revision.scroll": "La comparación se mantiene visible al desplazarse fuera de la tarjeta.",
   "releases.revision.sections": "La lista de secciones afectadas se desplaza por separado para no ocultar la ayuda del teclado ni desbordar la comparación.",
   "releases.revision.displayVersion": "Se muestra la versión 1.0.0.1 sin fecha ni hora de compilación.",
+  "releases.japaneseCopy.title": "1.0.1.1 — Mejoras en la interfaz en japonés",
+  "releases.japaneseCopy.summary": "Textos en japonés más claros al abrir archivos locales, buscar y comparar cambios. Los avisos del editor explican cuándo se perderán los cambios sin guardar.",
   "releases.current.title": "1.0.1 — Búsqueda y más idiomas",
   "releases.current.summary": "Publicado el 10 de noviembre de 2026 en Chrome Web Store.",
   "releases.current.languages": "Se añaden el español, el alemán, el japonés y el rumano a la configuración, la ventana de la extensión, los controles del visor, el editor y la búsqueda.",

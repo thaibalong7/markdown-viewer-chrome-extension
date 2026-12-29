@@ -9,7 +9,7 @@ Open the existing Markdown Plus item and choose **Package → Upload new package
 | Field | Value / action |
 | --- | --- |
 | ZIP file | A newly built release ZIP containing the updated manifest and native locale metadata. Follow [Building a release](../releasing.md); do not reuse an older ZIP. |
-| Version | Taken from the ZIP's `manifest.json → version`. Increase it above the currently published version before packaging; the current released version is `1.0.1`. |
+| Version | Taken from the ZIP's `manifest.json → version`. Increase it above the currently published version before packaging; the current released version is `1.0.1.1`. |
 | Name / title | `Markdown Plus - Free Markdown Viewer`, read from the uploaded manifest. |
 | Short description / summary | Read from the uploaded `_locales/<locale>/messages.json`; use the values below to verify the preview. |
 

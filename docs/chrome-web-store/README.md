@@ -1,13 +1,13 @@
 # Chrome Web Store release reference
 
-The **1.0.1.1** package contains Japanese interface wording improvements. See the [1.0.1.1 release record](./release-1.0.1.1.md) for its package and Store status. Version **1.0.1** was published on **2026-11-10** on [Chrome Web Store](https://chromewebstore.google.com/detail/markdown-plus/afbdmkpldpbkmmhejjlajocpneaiipmk).
+Version **1.0.1.1** was published on **2026-12-19** on [Chrome Web Store](https://chromewebstore.google.com/detail/markdown-plus/afbdmkpldpbkmmhejjlajocpneaiipmk) with Japanese interface wording improvements. See the [1.0.1.1 release record](./release-1.0.1.1.md) for package and Store evidence. It follows **1.0.1**, published on **2026-11-10**.
 
-This release includes Find/workspace search, seven interface languages, matching website editions, and the Store listing copy for **Markdown Plus - Free Markdown Viewer**. The [submission form guide](./submission-form.md) and [listing copy](./store-listing.md#detailed-descriptions) remain reusable references for future updates.
+The current release includes Find/workspace search, seven interface languages, matching website editions, and the Store listing copy for **Markdown Plus - Free Markdown Viewer**. The [submission form guide](./submission-form.md) and [listing copy](./store-listing.md#detailed-descriptions) remain reusable references for future updates.
 
 | Reference | Contents |
 | --- | --- |
 | [Release notes](../../CHANGELOG.md) | User-facing changes, setup, and known limitations. |
-| [1.0.1.1 release record](./release-1.0.1.1.md) | Japanese copy update, verified package, and Store status. |
+| [1.0.1.1 release record](./release-1.0.1.1.md) | Current published release: Japanese copy update, verified package, and Store status. |
 | [1.0.1 release record](./release-1.0.1.md) | Published release scope, package metadata, and checksum. |
 | [1.0.0.1 release record](./release-1.0.0.1.md) | Bug-fix scope, local package metadata, checksum, and verification status. |
 | [1.0.0 release record](./release-1.0.0.md) | Item identity, selected form metadata, local candidate evidence, and verification limits. |

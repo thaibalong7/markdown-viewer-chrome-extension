@@ -2,7 +2,7 @@
 
 ## Scope and status
 
-Submitted on **2026-12-18** for the existing [Chrome Web Store listing](https://chromewebstore.google.com/detail/markdown-plus/afbdmkpldpbkmmhejjlajocpneaiipmk). The Dashboard confirmed receipt and showed the update was awaiting review. Automatic publication after approval is enabled. The public package was **1.0.1** at submission.
+Released on **2026-12-19** on [Chrome Web Store](https://chromewebstore.google.com/detail/markdown-plus/afbdmkpldpbkmmhejjlajocpneaiipmk). The update was submitted on **2026-12-18** with automatic publication after approval, replacing **1.0.1**. The public listing, checked on **2026-12-29**, shows version **1.0.1.1** and **Updated December 19, 2026**. This check confirms the listed version and date; it did not compare the Store binary with the local archive below.
 
 This revision improves Japanese copy for file access, search, the table of contents, editing, and change review. The Japanese Store description was saved and verified in the Dashboard before submission. The Japanese website guide and release notes were reachable on GitHub Pages. See the [changelog](../../CHANGELOG.md#1011--japanese-interface-improvements) and the [Japanese release notes](../../site/ja/releases/index.html#v1-0-1-1).
 

@@ -84,7 +84,7 @@ Requires **Google Chrome 116 or newer**.
 
 ## Release notes
 
-**1.0.1.1 — Japanese interface improvements.** Clearer instructions for opening local files and editing, with more familiar labels for search and change review. [日本語のリリースノート](https://thaibalong7.github.io/markdown-viewer-chrome-extension/ja/releases/#v1-0-1-1) · [日本語の使い方ガイド](https://thaibalong7.github.io/markdown-viewer-chrome-extension/ja/guide/)
+**1.0.1.1 — Japanese interface improvements.** Released December 19, 2026. Clearer instructions for opening local files and editing, with more familiar labels for search and change review. [日本語のリリースノート](https://thaibalong7.github.io/markdown-viewer-chrome-extension/ja/releases/#v1-0-1-1) · [日本語の使い方ガイド](https://thaibalong7.github.io/markdown-viewer-chrome-extension/ja/guide/)
 
 **1.0.1 — Search and more interface languages.** Released November 10, 2026. Find in a document, search across workspace text files, and use Spanish, German, Japanese, or Romanian alongside English, Vietnamese, and Simplified Chinese.
 

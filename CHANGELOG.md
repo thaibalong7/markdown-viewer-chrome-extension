@@ -2,6 +2,8 @@
 
 ## 1.0.1.1 — Japanese interface improvements
 
+Released on **December 19, 2026** on Chrome Web Store.
+
 - Clarify how to grant Chrome access to local files and choose the original file before editing.
 - Use familiar Japanese labels in Settings, the popup, the table of contents, search, and change review. Editor prompts explain when unsaved edits will be lost.
 - Align the Japanese Chrome Web Store description and illustrated guide with the updated interface.

@@ -1,6 +1,6 @@
 # Chrome Web Store — remaining work
 
-Markdown Plus 1.0.1 is published (November 10, 2026). Release inputs and evidence now live in [docs/chrome-web-store/](../../docs/chrome-web-store/README.md); approved images, editable artwork, and demo fixtures live in [assets/chrome-web-store/](../../assets/chrome-web-store/README.md). This folder contains only unfinished verification and improvements for future releases.
+Markdown Plus 1.0.1.1 is published (December 19, 2026). Release inputs and evidence now live in [docs/chrome-web-store/](../../docs/chrome-web-store/README.md); approved images, editable artwork, and demo fixtures live in [assets/chrome-web-store/](../../assets/chrome-web-store/README.md). This folder contains only unfinished verification and improvements for future releases.
 
 ## Verification and release operations
 

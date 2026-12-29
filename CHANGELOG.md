@@ -1,5 +1,11 @@
 # Release notes
 
+## 1.0.1.2 — Security dependency updates
+
+Packaged on **December 29, 2026**; not yet published.
+
+- Update DOMPurify to 3.5.2 and es-toolkit to 1.54.0 to include upstream security fixes. Features and permissions are unchanged.
+
 ## 1.0.1.1 — Japanese interface improvements
 
 Released on **December 19, 2026** on Chrome Web Store.
